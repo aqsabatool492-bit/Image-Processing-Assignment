@@ -1,7 +1,0 @@
-
-numpy
-matplotlib
-opencv-python
-scikit-learn
-pytesseract
-jupyter
